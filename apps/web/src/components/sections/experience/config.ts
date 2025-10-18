@@ -2,32 +2,18 @@ import type { Experience } from "@/types/experience";
 
 const experiences: Experience[] = [
   {
-    name: "Web Development",
-    duration: "2022 - Present",
-    company: "Acme Inc",
+    name: "Freelance Full Stack Developer",
+    duration: "2019 - 2022",
+    company: "Self-Employed",
     description:
-      "Building beautiful and functional websites using modern web technologies, focusing on performance, accessibility, and SEO-friendly design.",
+      "Delivered end-to-end web solutions for diverse clients using React, Node.js, and cloud services. Managed projects independently from requirement gathering to deployment while maintaining strong client relationships and building a solid portfolio of successful projects.",
   },
   {
-    name: "UI/UX Design",
-    duration: "2021 - 2022",
-    company: "Creative Designs Ltd",
+    name: "Tech Lead",
+    duration: "September 2022 - Present",
+    company: "TechStaunch Solutions",
     description:
-      "Creating delightful and intuitive user experiences, specializing in responsive design and user-centric methodologies.",
-  },
-  {
-    name: "Database Management",
-    duration: "2020 - 2022",
-    company: "DataTech Solutions",
-    description:
-      "Storing and organizing data efficiently, ensuring data integrity, and optimizing database queries for high traffic applications.",
-  },
-  {
-    name: "Mobile Development",
-    duration: "2019 - 2021",
-    company: "Innovative Apps Inc",
-    description:
-      "Crafting engaging and scalable apps for smartphones and tablets, focusing on cross-platform development and native performance.",
+      "Leading technical initiatives and architectural decisions while mentoring team members. Driving the adoption of best practices, code quality standards, and modern development methodologies to deliver high-impact solutions.",
   },
 ];
 

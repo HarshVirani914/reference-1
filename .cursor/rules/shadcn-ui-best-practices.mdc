@@ -1,0 +1,9 @@
+---
+description: Guidelines for using Shadcn UI components in your project
+globs: **/*.{ts,tsx,js,jsx}
+alwaysApply: true
+---
+- Follow component naming conventions
+- Use props for customization
+- Implement proper accessibility attributes
+- Utilize variant props for styling options

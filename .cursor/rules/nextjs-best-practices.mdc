@@ -1,0 +1,9 @@
+---
+description: Best practices for Next.js applications and routing
+globs: **/*.{ts,tsx,js,jsx}
+alwaysApply: true
+---
+- Use the App Router for better performance
+- Implement proper error boundaries
+- Use proper data fetching patterns with suspense
+- Optimize images using Next.js Image component

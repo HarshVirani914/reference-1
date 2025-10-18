@@ -44,7 +44,7 @@ export default function SkillCard({
           borderRadius: "12px",
         }}
         className={cn(
-          "flex flex-col overflow-hidden border border-zinc-950/10 bg-white dark:border-zinc-50/10 dark:bg-zinc-900",
+          "flex h-full flex-col overflow-hidden border border-zinc-950/10 bg-white dark:border-zinc-50/10 dark:bg-zinc-900",
           className,
         )}
       >

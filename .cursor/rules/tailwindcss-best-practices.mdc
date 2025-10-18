@@ -1,0 +1,9 @@
+---
+description: Best practices for using Tailwind CSS in your project
+globs: **/*.{ts,tsx,js,jsx,css}
+alwaysApply: true
+---
+- Use utility-first approach for styling
+- Create custom components for repeated styles
+- Utilize responsive design utilities
+- Keep your Tailwind configuration DRY

@@ -2,20 +2,20 @@ import type { Metadata } from "@/types/metadata";
 
 const metadata: Metadata = {
   author: {
-    name: "John Doe",
-    username: "johndoe",
-    label: "Designer & Developer",
+    name: "Alish Satani",
+    username: "alishsatani",
+    label: "Tech Lead | Software Engineer",
   },
   site: {
-    title: "John Doe",
-    description: "Portfolio of web & UI designer/developer John Doe.",
-    url: "https://www.example.com",
+    title: "Alish Satani",
+    description: "Portfolio of web & software developer Alish Satani.",
+    url: "https://alishsatani.vercel.app",
     keywords: [
-      "web design",
-      "UI design",
+      "software development",
+      "application development",
       "web development",
       "portfolio",
-      "John Doe",
+      "Alish Satani",
     ],
     language: "en",
     charset: "UTF-8",

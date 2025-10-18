@@ -3,6 +3,14 @@ import TextReveal from "@/components/fancy/text-reveal";
 import MotionWrap from "@/components/motion-wrap";
 import { skills } from "@/components/sections/skills/config";
 
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@repo/ui/carousel";
+
 import SkillCard from "./skill-card";
 
 function Skills() {
@@ -23,16 +31,34 @@ function Skills() {
             expertise, making things happen.
           </p>
         </div>
-        <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
-          {skills.map((skill, index) => (
-            <SkillCard
-              key={`skill_${index}`}
-              index={index + 1}
-              name={skill.name}
-              description={skill.description}
-              thumbnail={skill.thumbnail}
-            />
-          ))}
+        <div className="flex items-center justify-center overflow-hidden lg:px-12">
+          <Carousel
+            opts={{
+              align: "start",
+            }}
+            className="w-full"
+          >
+            <CarouselContent>
+              {skills.map((skill, index) => (
+                <CarouselItem
+                  key={`project_${index}`}
+                  className="md:basis-1/2 xl:basis-1/3 2xl:basis-1/4"
+                >
+                  <div className="h-full">
+                    <SkillCard
+                      key={`skill_${index}`}
+                      index={index + 1}
+                      name={skill.name}
+                      description={skill.description}
+                      thumbnail={skill.thumbnail}
+                    />
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
         </div>
       </div>
     </MotionWrap>

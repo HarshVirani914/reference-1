@@ -40,9 +40,12 @@ const jsonLd: WithContext<Blog> = {
 };
 
 export default function BlogPage(): React.ReactElement {
-  const posts = [...blog.getPages()].sort(
-    (a, b) => b.data.date.getTime() - a.data.date.getTime(),
-  );
+  const posts = [...blog.getPages()].sort((a, b) => {
+    if (a.data.date instanceof Date && b.data.date instanceof Date) {
+      return b.data.date.getTime() - a.data.date.getTime();
+    }
+    return 0;
+  });
 
   return (
     <main className="my-14 flex-1">

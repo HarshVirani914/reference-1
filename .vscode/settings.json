@@ -33,7 +33,10 @@
       "(?:'|\"|`)([^']*)(?:'|\"|`)"
     ]
   ],
-  "tailwindCSS.experimental.configFile": "./tooling/tailwind/web.ts",
+  "tailwindCSS.experimental.configFile": {
+    "./tooling/tailwind/web.ts": "./tooling/tailwind/**",
+    "../apps/web/src/styles/globals.css": "../apps/web/src/**"
+  },
   "typescript.enablePromptUseWorkspaceTsdk": true,
   "typescript.preferences.autoImportFileExcludePatterns": [
     "next/router.d.ts",
@@ -48,5 +51,9 @@
   },
   "[typescriptreact]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
+  },
+  "cSpell.words": [
+    "Alish",
+    "Satani"
+  ]
 }

@@ -20,6 +20,7 @@
     "check:knip": "pnpm with-env knip",
     "lint:ws": "pnpm dlx sherif@latest",
     "postinstall": "pnpm lint:ws",
+    "start": "pnpm --filter @repo/web start",
     "typecheck": "turbo run typecheck",
     "ui-add": "turbo run ui-add",
     "with-env": "dotenv -e .env --"

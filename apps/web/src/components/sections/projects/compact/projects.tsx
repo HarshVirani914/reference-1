@@ -13,9 +13,14 @@ import {
 import ProjectCard from "./project-card";
 
 function Projects() {
-  const projects = [...project.getPages()].sort(
-    (a, b) => b.data.date.getTime() - a.data.date.getTime(),
-  );
+  const projects = [...project.getPages()].sort((a, b) => {
+    // Check if both dates are valid Date objects
+    if (a.data.date instanceof Date && b.data.date instanceof Date) {
+      return b.data.date.getTime() - a.data.date.getTime();
+    }
+    // If dates aren't valid, don't sort (maintain original order)
+    return 0;
+  });
 
   return (
     <MotionWrap className="w-full py-24 lg:py-32" id="projects">
